@@ -77,4 +77,3 @@ rework transition.
 - real side-effect adapters;
 - autonomous merge, deploy, or publication;
 - broad provider enablement for every registered role.
-
